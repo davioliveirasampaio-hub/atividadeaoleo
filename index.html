@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade de JavaScript</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <main>
+        <h1>Cadastro de Produtos</h1>
+
+        <form id="form-produto">
+            <input 
+                id="nome" 
+                type="text" 
+                placeholder="Nome do produto" 
+                required
+            />
+
+            <input 
+                id="preco" 
+                type="number" 
+                placeholder="Preço" 
+                step="0.01" 
+                min="0.01" 
+                required
+            />
+
+            <button type="submit">Adicionar</button>
+        </form>
+
+        <section>
+            <ul id="lista"></ul>
+            <p>Total: R$ <span id="total">0.00</span></p>
+        </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
